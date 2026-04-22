@@ -1,0 +1,22 @@
+{
+  "name": "wow-guia-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord: notificação quando reinos WoW (API US) voltam a ficar UP",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
